@@ -44,6 +44,8 @@ Count the number of valid passports - those that have all required fields. Treat
 
 Your puzzle answer was** 206.**
 
+![Puzzle answer results](https://github.com/chromilo/adventofcode/blob/main/day4_part1.JPG)
+
 --- Part Two ---
 The line is moving more quickly now, but you overhear airport security talking about how passports with invalid data are getting through. Better add some data validation, quick!
 
@@ -110,6 +112,8 @@ iyr:2010 hgt:158cm hcl:#b6652a ecl:blu byr:1944 eyr:2021 pid:093154719
 Count the number of valid passports - those that have all required fields and valid values. Continue to treat cid as optional. In your batch file, how many passports are valid?
 
 Your puzzle answer was **123.**
+
+![Puzzle answer result](https://github.com/chromilo/adventofcode/blob/main/day4_part2.JPG)
 
 Both parts of this puzzle are complete! They provide two gold stars: **
 
